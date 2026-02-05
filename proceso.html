@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestro Proceso — Birza</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #f5f1eb; overflow: hidden; }
+    .loader {
+      position: fixed; inset: 0; background: #f5f1eb; z-index: 10000;
+      display: flex; align-items: center; justify-content: center;
+      flex-direction: column; gap: 20px;
+    }
+    .loader-brand {
+      font-family: 'Playfair Display', serif; font-style: italic;
+      font-size: 48px; font-weight: 400; color: #1a1a1a; opacity: 0;
+    }
+    .loader-bar {
+      width: 100px; height: 1px; background: rgba(26,26,26,.1);
+      position: relative; overflow: hidden;
+    }
+    .loader-bar span {
+      position: absolute; inset: 0; background: #c4a265;
+      transform: scaleX(0); transform-origin: left;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-brand" id="loaderBrand">Birza</div>
+    <div class="loader-bar"><span id="loaderFill"></span></div>
+  </div>
+
+  <!-- Nav -->
+  <nav>
+    <a href="/" class="nav-logo" data-magnetic>Birza</a>
+    <ul class="nav-links">
+      <li><a href="/coleccion.html" data-magnetic>Colección</a></li>
+      <li><a href="/proceso.html" class="active" data-magnetic>Proceso</a></li>
+      <li><a href="/nosotros.html" data-magnetic>Nosotros</a></li>
+      <li><a href="/contacto.html" data-magnetic>Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="page-hero-label fade-up">Nuestro Proceso</div>
+    <h1 class="page-hero-title fade-up">
+      Del grano <em>verde</em><br>a la taza <em>perfecta</em>
+    </h1>
+    <p class="page-hero-sub fade-up">Cada paso está diseñado para preservar el carácter único de cada origen. Artesanía, ciencia y pasión en cada lote.</p>
+  </section>
+
+  <!-- Process Timeline -->
+  <section class="process-timeline">
+
+    <!-- Step 1: Selección -->
+    <div class="timeline-step">
+      <div class="timeline-content fade-up">
+        <span class="timeline-num">01</span>
+        <h2 class="timeline-title">Selección de Origen</h2>
+        <p class="timeline-desc">Viajamos directamente a las fincas cafeteras de Etiopía, Colombia, Guatemala y Kenya. Trabajamos con productores que comparten nuestra obsesión por la calidad. Cada lote es evaluado con protocolos de catación SCA, buscando perfiles sensoriales extraordinarios con puntajes superiores a 86.</p>
+        <div class="timeline-details">
+          <div class="timeline-detail">
+            <span class="timeline-detail-num">12</span>
+            <span class="timeline-detail-label">Orígenes</span>
+          </div>
+          <div class="timeline-detail">
+            <span class="timeline-detail-num">86+</span>
+            <span class="timeline-detail-label">Puntaje SCA</span>
+          </div>
+          <div class="timeline-detail">
+            <span class="timeline-detail-num">3</span>
+            <span class="timeline-detail-label">Continentes</span>
+          </div>
+        </div>
+      </div>
+      <div class="timeline-img fade-up">
+        <img src="/images/green-beans.jpg" alt="Selección de granos verdes">
+      </div>
+    </div>
+
+    <!-- Step 2: Tueste -->
+    <div class="timeline-step reverse">
+      <div class="timeline-content fade-up">
+        <span class="timeline-num">02</span>
+        <h2 class="timeline-title">Tueste Artesanal</h2>
+        <p class="timeline-desc">En nuestro estudio de Buenos Aires, cada lote se tuesta en micro-batches de 12kg. Desarrollamos curvas de tueste específicas para cada origen, monitoreando temperatura, tiempo y desarrollo con precisión milimétrica. Buscamos resaltar las notas inherentes de cada grano.</p>
+        <div class="timeline-details">
+          <div class="timeline-detail">
+            <span class="timeline-detail-num">12kg</span>
+            <span class="timeline-detail-label">Por lote</span>
+          </div>
+          <div class="timeline-detail">
+            <span class="timeline-detail-num">14min</span>
+            <span class="timeline-detail-label">Tueste promedio</span>
+          </div>
+          <div class="timeline-detail">
+            <span class="timeline-detail-num">210°</span>
+            <span class="timeline-detail-label">Temp. máxima</span>
+          </div>
+        </div>
+      </div>
+      <div class="timeline-img fade-up">
+        <img src="/images/roaster.jpg" alt="Proceso de tueste artesanal">
+      </div>
+    </div>
+
+    <!-- Step 3: Control de Calidad -->
+    <div class="timeline-step">
+      <div class="timeline-content fade-up">
+        <span class="timeline-num">03</span>
+        <h2 class="timeline-title">Control de Calidad</h2>
+        <p class="timeline-desc">Después del tueste, cada lote pasa por un riguroso control de calidad. Catamos, evaluamos color, densidad y humedad. Solo los lotes que cumplen nuestros estándares llegan a empaque. Los granos reposan entre 48 y 72 horas para alcanzar la desgasificación óptima.</p>
+        <div class="timeline-details">
+          <div class="timeline-detail">
+            <span class="timeline-detail-num">48h</span>
+            <span class="timeline-detail-label">Reposo mínimo</span>
+          </div>
+          <div class="timeline-detail">
+            <span class="timeline-detail-num">100%</span>
+            <span class="timeline-detail-label">Catación</span>
+          </div>
+          <div class="timeline-detail">
+            <span class="timeline-detail-num">11%</span>
+            <span class="timeline-detail-label">Humedad ideal</span>
+          </div>
+        </div>
+      </div>
+      <div class="timeline-img fade-up">
+        <img src="/images/roasting-beans.jpg" alt="Control de calidad">
+      </div>
+    </div>
+
+    <!-- Step 4: Empaque y Entrega -->
+    <div class="timeline-step reverse">
+      <div class="timeline-content fade-up">
+        <span class="timeline-num">04</span>
+        <h2 class="timeline-title">Empaque & Entrega</h2>
+        <p class="timeline-desc">Empacamos al vacío con válvula unidireccional para preservar la frescura. Cada bolsa incluye fecha de tueste, perfil de sabor y notas de origen. Despachamos dentro de las 48 horas posteriores al tueste para que recibas el café en su punto máximo de expresión.</p>
+        <div class="timeline-details">
+          <div class="timeline-detail">
+            <span class="timeline-detail-num">48h</span>
+            <span class="timeline-detail-label">Despacho post-tueste</span>
+          </div>
+          <div class="timeline-detail">
+            <span class="timeline-detail-num">N₂</span>
+            <span class="timeline-detail-label">Flush de nitrógeno</span>
+          </div>
+          <div class="timeline-detail">
+            <span class="timeline-detail-num">∞</span>
+            <span class="timeline-detail-label">Devoción</span>
+          </div>
+        </div>
+      </div>
+      <div class="timeline-img fade-up">
+        <img src="/images/machine.jpg" alt="Empaque de café Birza">
+      </div>
+    </div>
+  </section>
+
+  <!-- Equipment Section -->
+  <section class="process-equipment">
+    <div class="process-equipment-header">
+      <div class="about-label fade-up">Nuestro Equipo</div>
+      <h2 class="about-title fade-up">La máquina al servicio del grano</h2>
+    </div>
+    <div class="equipment-grid">
+      <div class="equipment-item fade-up">
+        <div class="equipment-img">
+          <img src="/images/roaster-machine.jpg" alt="Tostadora">
+        </div>
+        <h3 class="equipment-name">Tostadora Loring S35</h3>
+        <p class="equipment-desc">Eficiencia térmica superior y control de emisiones. Permite perfiles de tueste complejos con máxima consistencia.</p>
+      </div>
+      <div class="equipment-item fade-up">
+        <div class="equipment-img">
+          <img src="/images/coffee-bag.jpg" alt="Máquina de espresso">
+        </div>
+        <h3 class="equipment-name">Estación de Catación</h3>
+        <p class="equipment-desc">Equipada con La Marzocco y molinero EK43 para evaluar cada lote con la máxima precisión sensorial.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <svg class="sparkle gold" viewBox="0 0 24 24" width="20" height="20" style="margin-bottom:32px"><path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/></svg>
+    <div class="cta-title fade-up">
+      <span class="outline">Probá</span> el<br>resultado
+    </div>
+    <p class="cta-sub fade-up">Descubrí el café que nace de este proceso en nuestra colección.</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap" class="fade-up">
+      <a href="/coleccion.html" class="btn" data-magnetic>
+        <span>Ver Colección</span>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div>
+      <div class="footer-brand">Birza</div>
+      <div class="footer-copy">Buenos Aires, Argentina<br>Roast Studio Edition<br>© 2025</div>
+    </div>
+    <div>
+      <div class="footer-col-title">Navegación</div>
+      <ul class="footer-links">
+        <li><a href="/coleccion.html">Colección</a></li>
+        <li><a href="/proceso.html">Proceso</a></li>
+        <li><a href="/nosotros.html">Nosotros</a></li>
+        <li><a href="/contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Contacto</div>
+      <a href="mailto:hola@birza.ar" class="footer-email">hola@birza.ar</a>
+      <ul class="footer-links" style="margin-top:24px">
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">Pinterest</a></li>
+      </ul>
+    </div>
+    <div class="footer-bottom">
+      <span>Birza Coffee — Roast Studio Edition</span>
+      <span>Hecho con devoción</span>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/pages/proceso.js"></script>
+</body>
+</html>

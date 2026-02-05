@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birza — Premium Coffee</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #f5f1eb; overflow: hidden; }
+    .loader {
+      position: fixed; inset: 0; background: #f5f1eb; z-index: 10000;
+      display: flex; align-items: center; justify-content: center;
+      flex-direction: column; gap: 20px;
+    }
+    .loader-brand {
+      font-family: 'Playfair Display', serif; font-style: italic;
+      font-size: 48px; font-weight: 400; color: #1a1a1a; opacity: 0;
+    }
+    .loader-bar {
+      width: 100px; height: 1px; background: rgba(26,26,26,.1);
+      position: relative; overflow: hidden;
+    }
+    .loader-bar span {
+      position: absolute; inset: 0; background: #c4a265;
+      transform: scaleX(0); transform-origin: left;
+    }
+    nav { opacity: 0; }
+  </style>
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-brand" id="loaderBrand">Birza</div>
+    <div class="loader-bar"><span id="loaderFill"></span></div>
+  </div>
+
+  <!-- Nav -->
+  <nav>
+    <a href="/" class="nav-logo" data-magnetic>Birza</a>
+    <ul class="nav-links">
+      <li><a href="/coleccion.html" data-magnetic>Colección</a></li>
+      <li><a href="/proceso.html" data-magnetic>Proceso</a></li>
+      <li><a href="/nosotros.html" data-magnetic>Nosotros</a></li>
+      <li><a href="/contacto.html" data-magnetic>Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-counter">25/365</div>
+    <div class="hero-side-left">Premium Coffee</div>
+    <div class="hero-side-right">Roast Studio Edition</div>
+
+    <div class="hero-title">
+      <span class="word">Birza</span>
+    </div>
+
+    <div class="hero-composition">
+      <div class="hero-gold-bar"></div>
+      <div class="hero-image-frame">
+        <img src="/images/latte-art.jpg" alt="Coffee texture">
+      </div>
+    </div>
+
+    <div class="hero-bottom">
+      <span class="hero-date">Sabor de marca</span>
+      <svg class="sparkle gold" viewBox="0 0 24 24" width="16" height="16"><path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/></svg>
+    </div>
+
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <section class="marquee-section">
+    <div class="marquee-track" id="marquee">
+      <div class="marquee-item">Single Origin<span class="dot"></span></div>
+      <div class="marquee-item">Tostado Artesanal<span class="dot"></span></div>
+      <div class="marquee-item">Premium Blend<span class="dot"></span></div>
+      <div class="marquee-item">Edición Limitada<span class="dot"></span></div>
+      <div class="marquee-item">Single Origin<span class="dot"></span></div>
+      <div class="marquee-item">Tostado Artesanal<span class="dot"></span></div>
+      <div class="marquee-item">Premium Blend<span class="dot"></span></div>
+      <div class="marquee-item">Edición Limitada<span class="dot"></span></div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about">
+    <div>
+      <div class="about-label fade-up">Nuestra Esencia</div>
+      <h2 class="about-title fade-up">Cada grano cuenta una historia de origen, artesanía y devoción</h2>
+      <p class="about-text fade-up">Birza nace de la búsqueda incansable del café perfecto. Seleccionamos granos de las regiones más excepcionales del mundo y los tostamos con la precisión de un estudio de arte, creando perfiles de sabor que son obras maestras en cada taza.</p>
+    </div>
+    <div class="about-right">
+      <div class="about-stats">
+        <div class="stat fade-up">
+          <div class="stat-number" data-count="12">0</div>
+          <div class="stat-label">Orígenes</div>
+        </div>
+        <div class="stat fade-up">
+          <div class="stat-number" data-count="365">0</div>
+          <div class="stat-label">Días de Tueste</div>
+        </div>
+        <div class="stat fade-up">
+          <div class="stat-number" data-count="8">0</div>
+          <div class="stat-label">Años</div>
+        </div>
+        <div class="stat fade-up">
+          <div class="stat-number" data-count="25">0</div>
+          <div class="stat-label">Ediciones</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Image -->
+  <section class="featured">
+    <div class="featured-wrapper">
+      <div class="featured-overlay"></div>
+      <img src="/images/espresso.jpg" alt="Coffee preparation">
+    </div>
+    <div class="featured-caption">
+      <span>Roast Studio — Buenos Aires</span>
+      <span>Edición 2025</span>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="products">
+    <div class="products-header">
+      <div class="products-title fade-up">La Colección</div>
+      <div class="products-count fade-up">03 Ediciones</div>
+    </div>
+    <div class="products-grid">
+      <div class="product-card fade-up">
+        <span class="product-num">001</span>
+        <div class="product-img">
+          <img src="/images/coffee-bag.jpg" alt="Ethiopia Yirgacheffe">
+        </div>
+        <div class="product-name">Ethiopia Yirgacheffe</div>
+        <div class="product-origin">Sidamo · 1,950 msnm</div>
+        <div class="product-price">$4,200</div>
+        <div class="product-line"></div>
+      </div>
+      <div class="product-card fade-up">
+        <span class="product-num">002</span>
+        <div class="product-img">
+          <img src="/images/beans-display.jpg" alt="Colombia Huila">
+        </div>
+        <div class="product-name">Colombia Huila</div>
+        <div class="product-origin">San Agustín · 1,800 msnm</div>
+        <div class="product-price">$3,800</div>
+        <div class="product-line"></div>
+      </div>
+      <div class="product-card fade-up">
+        <span class="product-num">003</span>
+        <div class="product-img">
+          <img src="/images/roasting-beans.jpg" alt="Guatemala Antigua">
+        </div>
+        <div class="product-name">Guatemala Antigua</div>
+        <div class="product-origin">Sacatepéquez · 1,600 msnm</div>
+        <div class="product-price">$3,500</div>
+        <div class="product-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="process">
+    <div class="process-label fade-up">Nuestro Proceso</div>
+    <div class="process-grid">
+      <div class="process-step fade-up">
+        <div class="process-num">01</div>
+        <div class="process-name">Selección</div>
+        <div class="process-desc">Viajamos a cada finca para elegir los granos con el perfil aromático más extraordinario.</div>
+      </div>
+      <div class="process-step fade-up">
+        <div class="process-num">02</div>
+        <div class="process-name">Tueste</div>
+        <div class="process-desc">Cada lote se tuesta en micro-batches con curvas desarrolladas artesanalmente en nuestro estudio.</div>
+      </div>
+      <div class="process-step fade-up">
+        <div class="process-num">03</div>
+        <div class="process-name">Reposo</div>
+        <div class="process-desc">Permitimos que los granos desgasifiquen naturalmente para alcanzar su punto óptimo de sabor.</div>
+      </div>
+      <div class="process-step fade-up">
+        <div class="process-num">04</div>
+        <div class="process-name">Entrega</div>
+        <div class="process-desc">Empacamos al vacío y despachamos dentro de las 48 horas posteriores al tueste.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <svg class="sparkle gold" viewBox="0 0 24 24" width="20" height="20" style="margin-bottom:32px"><path d="M12 0L14.59 9.41L24 12L14.59 14.59L12 24L9.41 14.59L0 12L9.41 9.41L12 0Z"/></svg>
+    <div class="cta-title fade-up">
+      <span class="outline">Descubrí</span> el<br>arte del café
+    </div>
+    <p class="cta-sub fade-up">Suscribite a nuestra edición mensual y recibí granos recién tostados de los mejores orígenes del mundo, directamente en tu puerta.</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap" class="fade-up">
+      <button class="btn" data-magnetic>
+        <span>Suscribirse</span>
+        <span class="arrow">→</span>
+      </button>
+      <button class="btn-outline" data-magnetic>
+        <span>Ver Colección</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div>
+      <div class="footer-brand">Birza</div>
+      <div class="footer-copy">Buenos Aires, Argentina<br>Roast Studio Edition<br>© 2025</div>
+    </div>
+    <div>
+      <div class="footer-col-title">Navegación</div>
+      <ul class="footer-links">
+        <li><a href="/coleccion.html">Colección</a></li>
+        <li><a href="/proceso.html">Proceso</a></li>
+        <li><a href="/nosotros.html">Nosotros</a></li>
+        <li><a href="/contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Contacto</div>
+      <a href="mailto:hola@birza.ar" class="footer-email">hola@birza.ar</a>
+      <ul class="footer-links" style="margin-top:24px">
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">Pinterest</a></li>
+      </ul>
+    </div>
+    <div class="footer-bottom">
+      <span>Birza Coffee — Roast Studio Edition</span>
+      <span>Hecho con devoción</span>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

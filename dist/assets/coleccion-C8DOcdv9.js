@@ -1,0 +1,1 @@
+import"./cursor-WEp5V92k.js";import{i}from"./shared-UuQ_XBDx.js";i();document.querySelectorAll(".filter-btn").forEach(e=>{e.addEventListener("click",()=>{document.querySelectorAll(".filter-btn").forEach(t=>t.classList.remove("active")),e.classList.add("active")})});
