@@ -5,6 +5,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import '../styles/main.css'
 import '../styles/pages.css'
 import { initCursor, initMagnetic } from '../interactions/cursor.js'
+import { initMobileMenu } from '../interactions/mobile-menu.js'
 
 gsap.registerPlugin(ScrollTrigger)
 
@@ -93,4 +94,5 @@ export function initPage() {
   // Cursor & magnetic
   initCursor()
   initMagnetic()
+  initMobileMenu()
 }

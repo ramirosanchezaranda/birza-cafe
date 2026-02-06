@@ -3,13 +3,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/jpeg" href="/images/birza-favicon.jpg">
   <title>Contacto — Birza</title>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="/assets/contacto-CpupQEWG.js"></script>
-  <link rel="modulepreload" crossorigin href="/assets/cursor-WEp5V92k.js">
-  <link rel="modulepreload" crossorigin href="/assets/shared-D7L7DEhw.js">
-  <link rel="stylesheet" crossorigin href="/assets/cursor-BZZNArMd.css">
-  <link rel="stylesheet" crossorigin href="/assets/shared-BFZLwZc1.css">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #f5f1eb; overflow: hidden; }
+    .loader {
+      position: fixed; inset: 0; background: #f5f1eb; z-index: 10000;
+      display: flex; align-items: center; justify-content: center;
+      flex-direction: column; gap: 20px;
+    }
+    .loader-brand {
+      font-family: 'Playfair Display', serif; font-style: italic;
+      font-size: 48px; font-weight: 400; color: #1a1a1a; opacity: 0;
+    }
+    .loader-bar {
+      width: 100px; height: 1px; background: rgba(26,26,26,.1);
+      position: relative; overflow: hidden;
+    }
+    .loader-bar span {
+      position: absolute; inset: 0; background: #c4a265;
+      transform: scaleX(0); transform-origin: left;
+    }
+  </style>
+  <script type="module" crossorigin src="/assets/contacto-CWLOLo8V.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/mobile-menu-DkXDeTJ9.js">
+  <link rel="modulepreload" crossorigin href="/assets/shared-1Sds3v93.js">
+  <link rel="stylesheet" crossorigin href="/assets/mobile-menu-Dw5NRqj7.css">
+  <link rel="stylesheet" crossorigin href="/assets/shared-BNORx_QW.css">
 </head>
 <body>
 
@@ -30,7 +52,20 @@
       <li><a href="/nosotros.html" data-magnetic>Nosotros</a></li>
       <li><a href="/contacto.html" class="active" data-magnetic>Contacto</a></li>
     </ul>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Abrir menú">
+      <span></span><span></span>
+    </button>
   </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-menu-links">
+      <li><a href="/coleccion.html">Colección</a></li>
+      <li><a href="/proceso.html">Proceso</a></li>
+      <li><a href="/nosotros.html">Nosotros</a></li>
+      <li><a href="/contacto.html">Contacto</a></li>
+    </ul>
+  </div>
 
   <!-- Page Hero -->
   <section class="page-hero">

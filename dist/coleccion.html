@@ -3,13 +3,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/jpeg" href="/images/birza-favicon.jpg">
   <title>La Colección — Birza</title>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="/assets/coleccion-6lyitnU9.js"></script>
-  <link rel="modulepreload" crossorigin href="/assets/cursor-WEp5V92k.js">
-  <link rel="modulepreload" crossorigin href="/assets/shared-D7L7DEhw.js">
-  <link rel="stylesheet" crossorigin href="/assets/cursor-BZZNArMd.css">
-  <link rel="stylesheet" crossorigin href="/assets/shared-BFZLwZc1.css">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #f5f1eb; overflow: hidden; }
+    .loader {
+      position: fixed; inset: 0; background: #f5f1eb; z-index: 10000;
+      display: flex; align-items: center; justify-content: center;
+      flex-direction: column; gap: 20px;
+    }
+    .loader-brand {
+      font-family: 'Playfair Display', serif; font-style: italic;
+      font-size: 48px; font-weight: 400; color: #1a1a1a; opacity: 0;
+    }
+    .loader-bar {
+      width: 100px; height: 1px; background: rgba(26,26,26,.1);
+      position: relative; overflow: hidden;
+    }
+    .loader-bar span {
+      position: absolute; inset: 0; background: #c4a265;
+      transform: scaleX(0); transform-origin: left;
+    }
+  </style>
+  <script type="module" crossorigin src="/assets/coleccion-DLcE9cF2.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/mobile-menu-DkXDeTJ9.js">
+  <link rel="modulepreload" crossorigin href="/assets/shared-1Sds3v93.js">
+  <link rel="stylesheet" crossorigin href="/assets/mobile-menu-Dw5NRqj7.css">
+  <link rel="stylesheet" crossorigin href="/assets/shared-BNORx_QW.css">
 </head>
 <body>
 
@@ -30,7 +52,20 @@
       <li><a href="/nosotros.html" data-magnetic>Nosotros</a></li>
       <li><a href="/contacto.html" data-magnetic>Contacto</a></li>
     </ul>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Abrir menú">
+      <span></span><span></span>
+    </button>
   </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-menu-links">
+      <li><a href="/coleccion.html">Colección</a></li>
+      <li><a href="/proceso.html">Proceso</a></li>
+      <li><a href="/nosotros.html">Nosotros</a></li>
+      <li><a href="/contacto.html">Contacto</a></li>
+    </ul>
+  </div>
 
   <!-- Page Hero -->
   <section class="page-hero">
@@ -44,22 +79,22 @@
   <!-- Featured Banner -->
   <section class="collection-banner">
     <div class="collection-banner-img fade-up">
-      <img src="/images/beans-display.jpg" alt="Birza coffee beans display">
+      <img src="/images/machine.jpg" alt="Birza coffee beans display">
     </div>
   </section>
 
   <!-- Products Full Grid -->
   <section class="collection-grid-section">
     <div class="collection-filters fade-up">
-      <button class="filter-btn active">Todos</button>
-      <button class="filter-btn">Single Origin</button>
-      <button class="filter-btn">Blend</button>
-      <button class="filter-btn">Edición Limitada</button>
+      <button class="filter-btn active" data-filter="todos">Todos</button>
+      <button class="filter-btn" data-filter="single-origin">Single Origin</button>
+      <button class="filter-btn" data-filter="blend">Blend</button>
+      <button class="filter-btn" data-filter="edicion-limitada">Edición Limitada</button>
     </div>
 
     <div class="collection-grid">
       <!-- Card 1 -->
-      <div class="collection-card fade-up">
+      <div class="collection-card fade-up" data-category="single-origin">
         <div class="collection-card-img">
           <img src="/images/coffee-bag.jpg" alt="Ethiopia Yirgacheffe">
           <span class="collection-card-badge">Single Origin</span>
@@ -75,14 +110,14 @@
           </div>
           <p class="collection-card-desc">Granos cultivados a gran altitud en la cuna del café. Notas brillantes de jazmín y limón Meyer con un final de bergamota.</p>
           <div class="collection-card-footer">
-            <span class="collection-card-price">$4,200</span>
+            <span class="collection-card-price">$42,000</span>
             <span class="collection-card-weight">250g</span>
           </div>
         </div>
       </div>
 
       <!-- Card 2 -->
-      <div class="collection-card fade-up">
+      <div class="collection-card fade-up" data-category="single-origin">
         <div class="collection-card-img">
           <img src="/images/beans.jpg" alt="Colombia Huila">
           <span class="collection-card-badge">Single Origin</span>
@@ -98,14 +133,14 @@
           </div>
           <p class="collection-card-desc">De las montañas del Macizo Colombiano, un café con cuerpo redondo, dulzura de panela y un retrogusto de chocolate amargo.</p>
           <div class="collection-card-footer">
-            <span class="collection-card-price">$3,800</span>
+            <span class="collection-card-price">$38,000</span>
             <span class="collection-card-weight">250g</span>
           </div>
         </div>
       </div>
 
       <!-- Card 3 -->
-      <div class="collection-card fade-up">
+      <div class="collection-card fade-up" data-category="single-origin">
         <div class="collection-card-img">
           <img src="/images/roasting-beans.jpg" alt="Guatemala Antigua">
           <span class="collection-card-badge">Single Origin</span>
@@ -121,14 +156,14 @@
           </div>
           <p class="collection-card-desc">Cultivado entre volcanes, este café ofrece un perfil complejo con notas de cacao, canela y un dulzor de miel silvestre.</p>
           <div class="collection-card-footer">
-            <span class="collection-card-price">$3,500</span>
+            <span class="collection-card-price">$35,000</span>
             <span class="collection-card-weight">250g</span>
           </div>
         </div>
       </div>
 
       <!-- Card 4 -->
-      <div class="collection-card fade-up">
+      <div class="collection-card fade-up" data-category="blend">
         <div class="collection-card-img">
           <img src="/images/espresso.jpg" alt="Birza Signature Blend">
           <span class="collection-card-badge">Blend</span>
@@ -144,14 +179,14 @@
           </div>
           <p class="collection-card-desc">Nuestra mezcla insignia: un balance perfecto entre dulzura, acidez y cuerpo. Ideal para espresso y métodos de filtrado.</p>
           <div class="collection-card-footer">
-            <span class="collection-card-price">$3,200</span>
+            <span class="collection-card-price">$32,000</span>
             <span class="collection-card-weight">250g</span>
           </div>
         </div>
       </div>
 
       <!-- Card 5 -->
-      <div class="collection-card fade-up">
+      <div class="collection-card fade-up" data-category="edicion-limitada">
         <div class="collection-card-img">
           <img src="/images/latte-art.jpg" alt="Edición Reserva">
           <span class="collection-card-badge">Edición Limitada</span>
@@ -167,14 +202,14 @@
           </div>
           <p class="collection-card-desc">Lote limitado de granos kenianos con acidez vibrante, notas de grosella negra y un final largo de ciruela madura.</p>
           <div class="collection-card-footer">
-            <span class="collection-card-price">$5,600</span>
+            <span class="collection-card-price">$56,000</span>
             <span class="collection-card-weight">200g</span>
           </div>
         </div>
       </div>
 
       <!-- Card 6 -->
-      <div class="collection-card fade-up">
+      <div class="collection-card fade-up" data-category="blend">
         <div class="collection-card-img">
           <img src="/images/iced-coffee.jpg" alt="Cold Brew Blend">
           <span class="collection-card-badge">Blend</span>
@@ -190,7 +225,7 @@
           </div>
           <p class="collection-card-desc">Diseñado para extracción en frío. Cuerpo denso, dulzura natural de chocolate negro y un cierre limpio de almendra tostada.</p>
           <div class="collection-card-footer">
-            <span class="collection-card-price">$3,400</span>
+            <span class="collection-card-price">$34,000</span>
             <span class="collection-card-weight">350g</span>
           </div>
         </div>

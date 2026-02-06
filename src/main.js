@@ -20,6 +20,7 @@ import {
 
 // Interactions
 import { initCursor, initMagnetic } from './interactions/cursor.js'
+import { initMobileMenu } from './interactions/mobile-menu.js'
 
 // Register GSAP plugins
 gsap.registerPlugin(ScrollTrigger)
@@ -42,6 +43,7 @@ function init() {
   // Cursor & magnetic effects
   initCursor()
   initMagnetic()
+  initMobileMenu()
 }
 
 // Run when DOM is ready
