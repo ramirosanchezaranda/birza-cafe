@@ -8,13 +8,8 @@ if (form) {
   form.addEventListener('submit', (e) => {
     e.preventDefault()
 
-    const btn = form.querySelector('.btn span:first-child')
-    const originalText = btn.textContent
-    btn.textContent = '¡Mensaje enviado!'
-
-    setTimeout(() => {
-      btn.textContent = originalText
-      form.reset()
-    }, 3000)
+    // Sin servidor: se abre el correo con el mensaje escrito
+    const text = [...new FormData(form)].map(([name, value]) => `${name}: ${value}`).join('\n')
+    window.location.href = `mailto:hola@birza.ar?subject=${encodeURIComponent('Consulta desde la web')}&body=${encodeURIComponent(text)}`
   })
 }
