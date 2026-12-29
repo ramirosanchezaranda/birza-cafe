@@ -1,1 +1,0 @@
-import"./cursor-WEp5V92k.js";import{i}from"./shared-UuQ_XBDx.js";i();const t=document.getElementById("contactForm");t&&t.addEventListener("submit",n=>{n.preventDefault();const e=t.querySelector(".btn span:first-child"),o=e.textContent;e.textContent="¡Mensaje enviado!",setTimeout(()=>{e.textContent=o,t.reset()},3e3)});

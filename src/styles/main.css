@@ -861,6 +861,8 @@ footer {
   z-index: 200;
   padding: 0;
 }
+/* El dibujo es chico; el área para tocarlo, no. */
+.nav-hamburger::after { content: ''; position: absolute; inset: -12px -6px; }
 
 .nav-hamburger span {
   display: block;
